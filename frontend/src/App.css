@@ -1,0 +1,4 @@
+/* App-level scoped styles for NoteVault. Most styling is Tailwind-driven. */
+.App {
+    min-height: 100vh;
+}
