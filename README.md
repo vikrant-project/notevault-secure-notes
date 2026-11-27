@@ -56,7 +56,7 @@ notevault-secure-notes/
 
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/notevault-secure-notes.git
+git clone https://github.com/dreamagent-xyz/notevault-secure-notes.git
 cd notevault-secure-notes
 
 # Backend setup
